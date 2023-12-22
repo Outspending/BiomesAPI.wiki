@@ -123,7 +123,7 @@ This is the color of the grass inside the biome.
 **Parameters:**
 - Either "rrggbb" or "#rrggbb" is supported
 
-### End Result
+## End Result
 ```java
 CustomBiome biome = CustomBiome.builder() // Creates a new biome builder
         .resourceKey(BiomeResourceKey.of("test", "custombiome")) // Resource key for the biome aka "test:custombiome" (These cannot be registered twice, the resource keys MUST be different than other biomes.)
