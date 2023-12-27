@@ -25,7 +25,7 @@ repositories {
 Maven:
 ```xml
 <dependency>
-	<groupId>com..github.Outspending</groupId>
+	<groupId>com.github.Outspending</groupId>
 	<artifactId>BiomesAPI</artifactId>
 	<version>VERSION</version>
 </dependency>
