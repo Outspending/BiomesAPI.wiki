@@ -10,13 +10,6 @@ You can also check out **Nightly** builds of BiomesAPI. Nightly is a version of 
 
 BiomesAPI is my main project for right now. Hopefully this guide will help you lots and i will try and go into as much detail as i can. Thanks <3
 
-## Initializing NMS
-Now, once you've learned that. Now its time to initialize NMS for BiomesAPI. Before creating your custom biomes please add 
-```java
-NMSHandler.init();
-```
-to your `onEnable()` or `onLoad()` methods.
-
 ## Contributing
 If you'd like to contribute to the project please refer to [CONTRIBUTING.md](https://github.com/Outspending/BiomesAPI/blob/main/CONTRIBUTING.md)
 
